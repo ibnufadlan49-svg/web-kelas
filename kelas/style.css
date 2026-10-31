@@ -146,6 +146,16 @@ header {
     color: var(--white);
     font-size: 1.5rem;
     cursor: pointer;
+    padding: 8px;
+    border-radius: 6px;
+    line-height: 1;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mobile-menu-btn:hover,
+.mobile-menu-btn:focus-visible {
+    background-color: rgba(255, 255, 255, 0.1);
+    outline: none;
 }
 
 /* ==========================================
@@ -499,7 +509,11 @@ footer {
     }
 
     .mobile-menu-btn {
-        display: block;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+        order: 2;
     }
 
     .nav-links {
@@ -507,8 +521,8 @@ footer {
         flex-direction: column;
         position: absolute;
         top: 70px;
-        left: 0;
-        width: 100%;
+        right: 0;
+        width: min(85vw, 320px);
         background-color: var(--bg-navy);
         padding: 20px;
         box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);

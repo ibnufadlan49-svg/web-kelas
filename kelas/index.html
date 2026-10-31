@@ -141,10 +141,107 @@
 
     <section class="section" id="tugas">
       <div class="container">
-        <h2 class="section-title">Repositori & Modul Praktikum</h2>
-        <div class="grid-3">
-          <div class="card resource-card">
+        <h2 class="section-title">Tugas Akademik & Modul Praktikum</h2>
+        <div class="task-carousel">
+          <div class="carousel-controls">
+            <p class="carousel-hint">Geser untuk melihat tugas lainnya</p>
+            <div class="carousel-buttons">
+              <button
+                class="carousel-button"
+                type="button"
+                data-carousel-prev
+                aria-label="Lihat tugas sebelumnya"
+                disabled
+              >
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </button>
+              <button
+                class="carousel-button"
+                type="button"
+                data-carousel-next
+                aria-label="Lihat tugas berikutnya"
+              >
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+          <div
+            class="task-carousel-track"
+            id="taskCarousel"
+            tabindex="0"
+            aria-label="Daftar tugas akademik dan modul praktikum"
+          >
+          <article class="card resource-card task-card">
+            <i class="fa-solid fa-database resource-icon" aria-hidden="true"></i>
+            <span class="tag tag-info">Tugas Mata Kuliah</span>
+            <h3>Tugas Sistem Operasi</h3>
+            <p>
+              Lihat instruksi tugas, materi, dan tenggat pengumpulan melalui
+              portal e-learning.
+            </p>
+            <a
+              href="https://elearning2.universitasputrabangsa.ac.id/"
+              class="link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Lihat Tugas <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i
+            ></a>
+          </article>
+          <!--
+          <article class="card resource-card task-card">
+            <i class="fa-solid fa-laptop-code resource-icon" aria-hidden="true"></i>
+            <span class="tag tag-info">Praktikum</span>
+            <h3>Tugas Praktikum</h3>
+            <p>
+              Periksa modul praktikum dan petunjuk pengerjaan sebelum
+              mengumpulkan tugas.
+            </p>
+            <a
+              href="https://elearning2.universitasputrabangsa.ac.id/"
+              class="link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Lihat Tugas <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i
+            ></a>
+          </article>
+          -->
+          <article class="card resource-card task-card">
+            <i class="fa-solid fa-people-group resource-icon" aria-hidden="true"></i>
+            <span class="tag tag-info">Tugas Kelompok</span>
+            <h3>Proyek Mata Kuliah</h3>
+            <p>
+              Koordinasikan pengerjaan proyek bersama kelompok dan cek detail
+              tugas di e-learning.
+            </p>
+            <a
+              href="https://elearning2.universitasputrabangsa.ac.id/"
+              class="link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Lihat Tugas <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i
+            ></a>
+          </article>
+          <!--
+          <article class="card resource-card task-card">
+            <i class="fa-solid fa-file-lines resource-icon" aria-hidden="true"></i>
+            <span class="tag tag-info">Laporan</span>
+            <h3>Laporan Praktikum</h3>
+            <p>
+              Siapkan laporan sesuai format dan instruksi yang tersedia di
+              portal e-learning.
+            </p>
+            <a
+              href="https://elearning2.universitasputrabangsa.ac.id/"
+              class="link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Kirim Tugas <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i
+            ></a>
+          </article>
+          -->
+          <article class="card resource-card task-card">
             <i class="fa-brands fa-github resource-icon"></i>
+            <span class="tag tag-info">Repositori</span>
             <h3>GitHub Org Kelas</h3>
             <p>
               Kumpulan kode sumber praktikum, tugas kelompok, dan proyek mata
@@ -153,9 +250,10 @@
             <a href="#" class="link-btn"
               >Buka GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i
             ></a>
-          </div>
-          <div class="card resource-card">
+          </article>
+          <article class="card resource-card task-card">
             <i class="fa-solid fa-folder-open resource-icon"></i>
+            <span class="tag tag-info">Materi</span>
             <h3>Drive Materi</h3>
             <p>
               Akses slide presentasi dosen, modul praktikum, dan referensi buku
@@ -165,20 +263,7 @@
               >Akses Google Drive
               <i class="fa-solid fa-arrow-up-right-from-square"></i
             ></a>
-          </div>
-          <div class="card resource-card">
-            <i class="fa-solid fa-upload resource-icon"></i>
-            <h3>Pengumpulan Tugas</h3>
-            <p>
-              Formulir resmi pengumpulan tugas harian dan laporan praktikum.
-            </p>
-            <a
-              href="https://elearning2.universitasputrabangsa.ac.id/"
-              class="link-btn"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Kirim Tugas <i class="fa-solid fa-arrow-up-right-from-square"></i
-            ></a>
+          </article>
           </div>
         </div>
       </div>

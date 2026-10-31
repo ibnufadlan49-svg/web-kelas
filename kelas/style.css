@@ -328,6 +328,80 @@ header {
     align-items: center;
 }
 
+.task-carousel {
+    position: relative;
+}
+
+.carousel-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.carousel-hint {
+    color: #64748B;
+    font-size: 0.9rem;
+}
+
+.carousel-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.carousel-button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--white);
+    color: var(--bg-navy);
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.carousel-button:hover:not(:disabled) {
+    background-color: var(--bg-navy);
+    color: var(--white);
+}
+
+.carousel-button:focus-visible,
+.task-carousel-track:focus-visible {
+    outline: 3px solid var(--accent-blue);
+    outline-offset: 3px;
+}
+
+.carousel-button:disabled {
+    color: #A0AEC0;
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.task-carousel-track {
+    display: flex;
+    gap: 28px;
+    overflow-x: auto;
+    padding: 4px 2px 18px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+}
+
+.task-carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.task-carousel-track .task-card {
+    flex: 0 0 calc((100% - 56px) / 3);
+    scroll-snap-align: start;
+}
+
+.task-card .tag {
+    margin-top: 2px;
+}
+
 .resource-icon {
     font-size: 2.5rem;
     color: var(--bg-navy);
@@ -420,6 +494,10 @@ footer {
    8. RESPONSIVE DESIGN
    ========================================== */
 @media (max-width: 768px) {
+    .task-carousel-track .task-card {
+        flex-basis: calc((100% - 28px) / 2);
+    }
+
     .mobile-menu-btn {
         display: block;
     }
@@ -451,6 +529,16 @@ footer {
     .footer-content {
         flex-direction: column;
         text-align: center;
+    }
+}
+
+@media (max-width: 520px) {
+    .task-carousel-track .task-card {
+        flex-basis: 86%;
+    }
+
+    .carousel-hint {
+        font-size: 0.82rem;
     }
 }
 

@@ -194,6 +194,37 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const taskCarousel = document.getElementById("taskCarousel");
+  const previousTaskButton = document.querySelector("[data-carousel-prev]");
+  const nextTaskButton = document.querySelector("[data-carousel-next]");
+
+  if (taskCarousel && previousTaskButton && nextTaskButton) {
+    const updateTaskCarouselButtons = () => {
+      const maxScrollLeft =
+        taskCarousel.scrollWidth - taskCarousel.clientWidth;
+      previousTaskButton.disabled = taskCarousel.scrollLeft <= 1;
+      nextTaskButton.disabled = taskCarousel.scrollLeft >= maxScrollLeft - 1;
+    };
+
+    previousTaskButton.addEventListener("click", () => {
+      taskCarousel.scrollBy({
+        left: -taskCarousel.clientWidth * 0.85,
+        behavior: "smooth",
+      });
+    });
+    nextTaskButton.addEventListener("click", () => {
+      taskCarousel.scrollBy({
+        left: taskCarousel.clientWidth * 0.85,
+        behavior: "smooth",
+      });
+    });
+    taskCarousel.addEventListener("scroll", updateTaskCarouselButtons, {
+      passive: true,
+    });
+    window.addEventListener("resize", updateTaskCarouselButtons);
+    updateTaskCarouselButtons();
+  }
+
   // 2. Active Link Highlighting saat di-scroll
   const sections = document.querySelectorAll("section");
   const navItems = document.querySelectorAll(".nav-links a");

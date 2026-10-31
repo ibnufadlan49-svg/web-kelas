@@ -111,16 +111,16 @@ async function loadTable({ url, bodyId, columnCount, amountColumnIndex }) {
     const fragment = document.createDocumentFragment();
     rows.forEach((cells) => {
       const row = document.createElement("tr");
+      if (
+        amountColumnIndex !== undefined &&
+        parseNominal(cells[amountColumnIndex] ?? "") === highestAmount
+      ) {
+        row.classList.add("nunggak-highest-row");
+      }
 
       for (let index = 0; index < columnCount; index += 1) {
         const cell = document.createElement("td");
         cell.textContent = cells[index] ?? "";
-        if (
-          index === amountColumnIndex &&
-          parseNominal(cells[index] ?? "") === highestAmount
-        ) {
-          cell.classList.add("nunggak-highest-amount");
-        }
         row.append(cell);
       }
 

@@ -525,6 +525,12 @@ footer {
     color: var(--text-dark);
 }
 
+.kas-table tr.nunggak-highest-row td {
+    background-color: #FEE2E2;
+    color: #B91C1C;
+    font-weight: 700;
+}
+
 @media (max-width: 768px) {
     .kas-hero {
         padding-bottom: 64px;
